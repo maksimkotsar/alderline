@@ -76,7 +76,7 @@ export function SiteFooter() {
         </div>
         <div className="footer-contact-item">
           <img src={assetUrl("footer-icon-email.png")} alt="" />
-          <div><h3>Email</h3><p>hello@alderline.example</p></div>
+          <div><h3>Email</h3><p>hello@alderline.com</p></div>
         </div>
         <div className="footer-contact-item">
           <img src={assetUrl("footer-icon-location.png")} alt="" />
