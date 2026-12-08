@@ -22,13 +22,6 @@
   letter-spacing: -0.038em;
 }
 
-.patient-stories-intro p span {
-  margin-inline-start: calc(5 * var(--c));
-  color: #505458;
-  font-size: calc(16 * var(--c));
-  letter-spacing: -0.02em;
-}
-
 .patient-cases {
   display: grid;
   gap: calc(15 * var(--c));
@@ -198,7 +191,6 @@
   .patient-stories-intro { margin: 0; }
   .patient-stories-intro h2 { font-size: clamp(37px, 6.6vw, 62px); line-height: 1.02; }
   .patient-stories-intro p { margin-top: 12px; font-size: clamp(17px, 3vw, 22px); line-height: 1.35; }
-  .patient-stories-intro p span { margin-inline-start: 0; font-size: 0.86em; }
   .patient-stories-intro p br, .case-summary br { display: none; }
   .patient-cases { margin: 23px 0 0; gap: 15px; }
   .patient-case { grid-template-columns: minmax(0, 27fr) minmax(0, 73fr); align-items: start; gap: 16px; padding: 17px; border-radius: 23px; }

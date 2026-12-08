@@ -84,7 +84,7 @@ export function PatientStories({ onConsultation }) {
         <h2 id="patient-stories-title"><span>Real Patients.</span> <br />Real Treatment Results.</h2>
         <p>
           Explore published clinical cases showing how full-arch dental implants <br />
-          can address different dental conditions. <span>Portraits are illustrative.</span>
+          can address different dental conditions.
         </p>
       </header>
 
