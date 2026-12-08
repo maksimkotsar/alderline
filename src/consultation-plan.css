@@ -1,0 +1,189 @@
+.consultation-plan {
+  --p: 0.0920810313cqw;
+  padding-top: calc(68 * var(--p));
+  background: linear-gradient(116deg, #fdfdfd, #f8f9fa);
+}
+
+.planning-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 479fr) minmax(0, 517fr);
+  align-items: start;
+  gap: calc(20 * var(--p));
+  margin-inline: calc(41 * var(--p)) calc(30 * var(--p));
+}
+
+.planning-eyebrow {
+  display: flex;
+  align-items: center;
+  gap: calc(27 * var(--p));
+  margin: 0;
+  font-size: calc(31.5 * var(--p));
+  font-weight: 730;
+  line-height: calc(33.6 * var(--p));
+  letter-spacing: -0.033em;
+}
+
+.planning-eyebrow::after {
+  content: "";
+  flex: 1;
+  height: max(1px, calc(1.5 * var(--p)));
+  background: #93959a;
+}
+
+.planning-title {
+  margin: calc(52 * var(--p)) 0 0 calc(-2 * var(--p));
+  font-size: calc(77 * var(--p));
+  font-weight: 760;
+  letter-spacing: -0.049em;
+  line-height: calc(79 * var(--p));
+}
+
+.planning-title em {
+  display: block;
+  width: fit-content;
+  font-family: "Instrument Serif", Georgia, serif;
+  font-size: calc(94 * var(--p));
+  font-style: italic;
+  font-weight: 400;
+  line-height: calc(82 * var(--p));
+  letter-spacing: -0.025em;
+  transform: scaleX(1.29);
+  transform-origin: left center;
+  -webkit-text-stroke: calc(1.05 * var(--p));
+}
+
+.planning-description {
+  margin: calc(23 * var(--p)) 0 0;
+  font-size: calc(22 * var(--p));
+  line-height: 1.38;
+  letter-spacing: -0.032em;
+}
+
+.consultation-plan .planning-cta { justify-content: space-between; }
+
+.planning-cta {
+  width: calc(446 * var(--p));
+  min-height: calc(70 * var(--p));
+  gap: calc(15 * var(--p));
+  margin: calc(37 * var(--p)) 0 0 calc(-2 * var(--p));
+  padding: calc(10 * var(--p)) calc(30 * var(--p)) calc(10 * var(--p)) calc(40 * var(--p));
+  font-size: calc(29 * var(--p));
+  letter-spacing: -0.025em;
+  text-align: start;
+}
+
+.planning-cta img { flex: none; width: calc(38 * var(--p)); height: auto; }
+
+.planning-note {
+  margin: calc(12 * var(--p)) 0 0;
+  color: #4a4b4d;
+  font-size: calc(20 * var(--p));
+  font-style: italic;
+  line-height: 1.25;
+  letter-spacing: -0.028em;
+}
+
+.planning-photo {
+  display: block;
+  width: calc(501 * var(--p));
+  height: auto;
+  margin: calc(29 * var(--p)) 0 0 calc(-18 * var(--p));
+  border-radius: calc(33 * var(--p));
+}
+
+.planning-topics {
+  display: grid;
+  gap: calc(18 * var(--p));
+  margin: calc(29 * var(--p)) 0 0;
+  padding: calc(20 * var(--p)) calc(11 * var(--p));
+  border-radius: calc(28 * var(--p));
+  background: #f0f1f3;
+  list-style: none;
+}
+
+.planning-topic {
+  --icon-column: calc(118 * var(--p));
+  position: relative;
+  display: grid;
+  grid-template-columns: var(--icon-column) minmax(0, 1fr);
+  align-items: center;
+  min-height: calc(165 * var(--p));
+  border-radius: calc(25 * var(--p));
+  background: #fbfbfc;
+}
+
+.planning-topic:nth-child(2), .planning-topic:nth-child(3) { min-height: calc(168 * var(--p)); }
+.planning-topic:nth-child(n + 4) { min-height: calc(161 * var(--p)); }
+
+.planning-topic::before {
+  content: "";
+  position: absolute;
+  inset: calc(25 * var(--p)) auto calc(25 * var(--p)) var(--icon-column);
+  width: max(1px, calc(1.3 * var(--p)));
+  background: #97999d;
+}
+
+.planning-topic > img {
+  display: block;
+  justify-self: center;
+  width: calc(76 * var(--p));
+  height: calc(80 * var(--p));
+  object-fit: contain;
+}
+
+.planning-topic:nth-child(-n + 3) > img { transform: translateY(calc(-5 * var(--p))); }
+
+.planning-topic-copy { padding: calc(13 * var(--p)) calc(10 * var(--p)) calc(16 * var(--p)) calc(26 * var(--p)); }
+
+.planning-topic h3 {
+  margin: 0 0 calc(7 * var(--p));
+  font-size: calc(28.6 * var(--p));
+  font-weight: 760;
+  line-height: 1.02;
+  letter-spacing: -0.034em;
+}
+
+.planning-topic p {
+  margin: 0;
+  font-size: calc(18 * var(--p));
+  line-height: 1.17;
+  letter-spacing: -0.031em;
+}
+
+.planning-watermark {
+  height: calc(221 * var(--p));
+  background: url("/assets/planning-watermark.webp") center bottom / 100% auto no-repeat;
+}
+
+@media (min-width: 940px) {
+  .planning-title, .planning-description, .planning-cta { white-space: nowrap; }
+  .planning-topic:nth-child(4) p { font-size: calc(17 * var(--p)); }
+}
+
+@media (max-width: 939px) {
+  .consultation-plan { --p: 1px; padding-top: clamp(36px, 6vw, 56px); }
+  .planning-layout { grid-template-columns: minmax(0, 1fr); gap: 24px; margin-inline: var(--gutter); }
+  .planning-eyebrow { gap: 13px; font-size: clamp(20px, 3.4vw, 30px); line-height: 1.12; }
+  .planning-eyebrow::after { max-width: 110px; }
+  .planning-title { margin: 22px 0 0; font-size: clamp(37px, 8.6vw, 73px); line-height: 1.02; }
+  .planning-title em { font-size: 1.2em; line-height: 0.9; transform: none; }
+  .planning-title em br, .planning-description br, .planning-note br { display: none; }
+  .planning-description { max-width: 585px; margin-top: 21px; font-size: clamp(16px, 2.7vw, 21px); line-height: 1.45; }
+  .planning-cta { width: auto; max-width: 100%; min-height: 54px; margin: 21px 0 0; padding: 8px 14px 8px 16px; gap: 10px; font-size: clamp(17px, 3.4vw, 24px); }
+  .planning-cta img { width: 29px; }
+  .planning-note { max-width: 430px; margin-top: 10px; font-size: clamp(15px, 2.5vw, 19px); }
+  .planning-photo { width: min(100%, 501px); margin: 22px auto 0; border-radius: 22px; }
+  .planning-topics { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; margin: 0; padding: 11px; border-radius: 20px; }
+  .planning-topic:nth-child(n) { --icon-column: 56px; min-height: 0; border-radius: 15px; }
+  .planning-topic::before { inset-block: 13px; background: #c3c4c8; }
+  .planning-topic:nth-child(n) > img { width: 39px; height: 45px; transform: none; }
+  .planning-topic-copy { padding: 13px 10px 13px 11px; }
+  .planning-topic h3 { margin-bottom: 5px; font-size: clamp(18px, 2.7vw, 23px); line-height: 1.08; }
+  .planning-topic p { font-size: clamp(14px, 2.2vw, 16px); line-height: 1.35; }
+  .planning-topic br { display: none; }
+  .planning-watermark { height: 20vw; }
+}
+
+@media (max-width: 720px) {
+  .planning-topics { grid-template-columns: minmax(0, 1fr); }
+}

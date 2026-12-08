@@ -1,0 +1,283 @@
+.site-footer {
+  padding-top: calc(68 * var(--u));
+  background: #fdfdfd;
+}
+
+.footer-intro {
+  display: grid;
+  grid-template-columns: minmax(0, 824fr) minmax(0, 663fr);
+  grid-template-areas: "form copy";
+  align-items: start;
+  gap: calc(49 * var(--u));
+  margin-inline: calc(52 * var(--u));
+}
+
+.footer-copy { grid-area: copy; padding-top: calc(13 * var(--u)); }
+
+.footer-copy h2 {
+  margin: 0;
+  font-size: calc(92 * var(--u));
+  font-weight: 780;
+  line-height: calc(94 * var(--u));
+  letter-spacing: -0.06em;
+}
+
+.footer-copy em {
+  display: inline-block;
+  margin-inline-start: calc(10 * var(--u));
+  font-family: "Instrument Serif", Georgia, serif;
+  font-size: calc(104 * var(--u));
+  font-weight: 400;
+  line-height: 0.86;
+  letter-spacing: -0.018em;
+  transform: scaleX(1.24);
+  transform-origin: left center;
+  -webkit-text-stroke: calc(0.7 * var(--u));
+}
+
+.footer-copy p {
+  margin: calc(27 * var(--u)) 0 0;
+  color: #24272b;
+  font-size: calc(24 * var(--u));
+  line-height: 1.28;
+  letter-spacing: -0.028em;
+}
+
+.footer-booking {
+  grid-area: form;
+  min-width: 0;
+  padding: calc(34 * var(--u)) calc(39 * var(--u));
+  border-radius: calc(25 * var(--u));
+  background: #f3f4f6;
+}
+
+.footer-fields {
+  display: grid;
+  grid-template-columns: minmax(0, 349fr) minmax(0, 333fr);
+  gap: calc(36 * var(--u)) calc(63 * var(--u));
+}
+
+.footer-field {
+  --field-indent: calc(51 * var(--u));
+  position: relative;
+  display: block;
+  min-width: 0;
+}
+
+.footer-field img {
+  position: absolute;
+  left: 0;
+  top: calc(10 * var(--u));
+  width: calc(36 * var(--u));
+  height: calc(38 * var(--u));
+  object-fit: contain;
+  pointer-events: none;
+}
+
+.footer-field input, .footer-field textarea, .footer-date span {
+  color: #111;
+  font: inherit;
+  font-size: calc(21 * var(--u));
+  line-height: 1.3;
+  letter-spacing: -0.035em;
+}
+
+.footer-field input, .footer-field textarea {
+  display: block;
+  width: 100%;
+  min-width: 0;
+  min-height: calc(60 * var(--u));
+  padding: calc(15 * var(--u)) 0 calc(15 * var(--u)) var(--field-indent);
+  border: 0;
+  border-block-end: 1px solid #939599;
+  border-radius: 0;
+  background: transparent;
+}
+
+.footer-field textarea { height: calc(60 * var(--u)); resize: vertical; }
+.footer-field input::placeholder, .footer-field textarea::placeholder { color: #111; opacity: 1; }
+.footer-field input:focus-visible, .footer-field textarea:focus-visible { outline-offset: 2px; }
+
+.footer-date span {
+  position: absolute;
+  top: calc(15 * var(--u));
+  left: var(--field-indent);
+  pointer-events: none;
+}
+
+.footer-date input[data-empty="true"]:not(:focus) { color: transparent; }
+.footer-date input:focus + span { display: none; }
+
+.footer-date input::-webkit-calendar-picker-indicator {
+  position: absolute;
+  inset: calc(10 * var(--u)) auto auto 0;
+  width: calc(36 * var(--u));
+  height: calc(38 * var(--u));
+  padding: 0;
+  opacity: 0;
+  cursor: pointer;
+}
+
+.footer-booking .footer-book-cta { justify-content: space-between; }
+
+.footer-book-cta {
+  width: calc(395 * var(--u));
+  max-width: 100%;
+  min-height: calc(71 * var(--u));
+  margin-top: calc(48 * var(--u));
+  gap: calc(15 * var(--u));
+  padding: calc(10 * var(--u)) calc(34 * var(--u)) calc(10 * var(--u)) calc(47 * var(--u));
+  font-size: calc(29 * var(--u));
+  letter-spacing: -0.036em;
+  text-align: start;
+}
+
+.footer-book-cta img { display: block; flex: none; width: calc(41 * var(--u)); height: auto; }
+
+.footer-booking-status {
+  margin: calc(10 * var(--u)) 0 0;
+  color: #424449;
+  font-size: calc(16 * var(--u));
+  line-height: 1.35;
+}
+
+.footer-booking-status:empty { margin: 0; }
+
+.footer-watermark {
+  display: grid;
+  place-items: center;
+  overflow: clip;
+  height: 13.99cqw;
+  margin-top: calc(27 * var(--u));
+}
+
+.footer-watermark span {
+  color: transparent;
+  background: linear-gradient(#e7e9ec, #f1f2f4);
+  background-clip: text;
+  font-size: 16.7cqw;
+  font-weight: 900;
+  letter-spacing: -0.054em;
+  line-height: 0.84;
+  text-transform: uppercase;
+  transform: scaleX(1.14);
+}
+
+.footer-contacts {
+  display: grid;
+  grid-template-columns: minmax(0, 290fr) minmax(0, 273fr) minmax(0, 321fr) minmax(0, 374fr) minmax(0, 288fr);
+  align-items: stretch;
+  margin: calc(42 * var(--u)) calc(45 * var(--u)) 0 calc(44 * var(--u));
+}
+
+.footer-brand {
+  display: flex;
+  align-items: center;
+  gap: calc(11 * var(--u));
+  font-size: calc(30 * var(--u));
+  font-weight: 840;
+  letter-spacing: -0.049em;
+  text-transform: uppercase;
+}
+
+.footer-brand img { display: block; flex: none; width: calc(55 * var(--u)); height: auto; }
+
+.footer-contact-item {
+  display: grid;
+  grid-template-columns: calc(36 * var(--u)) minmax(0, 1fr);
+  align-items: start;
+  gap: calc(14 * var(--u));
+  min-height: calc(81 * var(--u));
+  padding: calc(3 * var(--u)) calc(8 * var(--u)) 0 calc(31 * var(--u));
+  border-inline-start: 1px solid #c8cbd0;
+}
+
+.footer-contact-item > img { display: block; width: 100%; height: auto; margin-top: calc(-4 * var(--u)); }
+
+.footer-contact-item h3 {
+  margin: 0 0 calc(4 * var(--u));
+  font-size: calc(19 * var(--u));
+  font-weight: 750;
+  line-height: 1.14;
+  letter-spacing: -0.045em;
+}
+
+.footer-contact-item p, .footer-contact-item address {
+  margin: 0;
+  color: #222427;
+  font-size: calc(16.5 * var(--u));
+  font-style: normal;
+  line-height: 1.45;
+  letter-spacing: -0.03em;
+  overflow-wrap: anywhere;
+}
+
+.footer-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: calc(16 * var(--u));
+  margin: calc(49 * var(--u)) calc(45 * var(--u)) 0;
+  padding: calc(38 * var(--u)) 0 calc(56 * var(--u));
+  border-block-start: 1px solid #c8cbd0;
+}
+
+.footer-bottom p {
+  margin: 0;
+  color: #27292c;
+  font-size: calc(16 * var(--u));
+  line-height: 1.5;
+  letter-spacing: -0.025em;
+}
+
+.footer-bottom nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: calc(18 * var(--u)) calc(49 * var(--u));
+  font-size: calc(18 * var(--u));
+  font-weight: 520;
+  line-height: 1.4;
+  letter-spacing: -0.035em;
+}
+
+.footer-bottom a:hover { text-decoration: underline; text-underline-offset: 0.2em; }
+
+@media (min-width: 1100px) {
+  .footer-copy h2, .footer-book-cta { white-space: nowrap; }
+}
+
+@media (max-width: 1099px) {
+  .site-footer { padding-top: clamp(36px, 6vw, 56px); }
+  .footer-intro { grid-template-columns: minmax(0, 1fr); grid-template-areas: "copy" "form"; gap: 20px; margin-inline: var(--gutter); }
+  .footer-copy { padding: 0; }
+  .footer-copy h2 { font-size: clamp(37px, 8.5vw, 70px); line-height: 1; }
+  .footer-copy em { margin-inline-start: 2px; font-size: 1.15em; line-height: 0.9; transform: scaleX(1.07); }
+  .footer-copy p { margin-top: 12px; font-size: clamp(16px, 2.7vw, 22px); line-height: 1.42; }
+  .footer-copy p br { display: none; }
+  .footer-booking { padding: 16px; border-radius: 18px; }
+  .footer-fields { gap: 10px 16px; }
+  .footer-field { --field-indent: 34px; }
+  .footer-field img { top: 10px; width: 26px; height: 28px; }
+  .footer-field input, .footer-field textarea, .footer-date span { font-size: 16px; }
+  .footer-field input, .footer-field textarea { min-height: 48px; padding-block: 12px; }
+  .footer-field textarea { height: 48px; }
+  .footer-date span { top: 12px; }
+  .footer-date input::-webkit-calendar-picker-indicator { inset-block-start: 10px; width: 26px; height: 28px; }
+  .footer-book-cta { width: auto; min-height: 50px; margin-top: 19px; gap: 10px; padding: 8px 13px 8px 16px; font-size: clamp(17px, 3.4vw, 23px); }
+  .footer-book-cta img { width: 29px; }
+  .footer-booking-status { font-size: 14px; }
+  .footer-watermark { margin-top: 19px; }
+  .footer-contacts { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px 16px; margin: 17px var(--gutter) 0; }
+  .footer-brand { grid-column: 1 / -1; gap: 8px; font-size: 25px; }
+  .footer-brand img { width: 40px; }
+  .footer-contact-item { grid-template-columns: 28px minmax(0, 1fr); min-height: 0; gap: 8px; padding: 8px 0 0; border: 0; }
+  .footer-contact-item h3 { font-size: 16px; }
+  .footer-contact-item p, .footer-contact-item address { font-size: 15px; }
+  .footer-bottom { flex-wrap: wrap; gap: 10px; margin: 22px var(--gutter) 0; padding: 15px 0 22px; }
+  .footer-bottom nav { gap: 8px 16px; font-size: 15px; }
+  .footer-bottom p { font-size: 14px; }
+}
+
+@media (max-width: 570px) {
+  .footer-fields, .footer-contacts { grid-template-columns: minmax(0, 1fr); }
+}

@@ -1,0 +1,258 @@
+.implant-treatment {
+  --t: 0.0920810313cqw;
+  padding: calc(52 * var(--t)) 0 calc(50 * var(--t));
+  background: #fdfdfd;
+}
+
+.treatment-overview {
+  display: grid;
+  grid-template-columns: minmax(0, 434fr) minmax(0, 560fr);
+  align-items: start;
+  gap: calc(18 * var(--t));
+  margin-inline: calc(49 * var(--t)) calc(25 * var(--t));
+}
+
+.treatment-heading {
+  margin: 0;
+  font-size: calc(55 * var(--t));
+  font-weight: 760;
+  line-height: 1.02;
+  letter-spacing: -0.048em;
+}
+
+.treatment-heading em {
+  font-family: "Instrument Serif", Georgia, serif;
+  font-size: 1.24em;
+  font-weight: 400;
+  line-height: 0.93;
+  letter-spacing: -0.022em;
+  -webkit-text-stroke: calc(0.65 * var(--t));
+}
+
+.treatment-intro .treatment-heading { margin-bottom: calc(24 * var(--t)); }
+
+.treatment-intro .treatment-heading em {
+  display: block;
+  width: fit-content;
+  transform: scaleX(1.19);
+  transform-origin: left center;
+}
+
+.treatment-intro p {
+  margin: 0;
+  font-size: calc(16.5 * var(--t));
+  line-height: 1.36;
+  letter-spacing: -0.036em;
+}
+
+.treatment-intro p + p { margin-top: calc(11 * var(--t)); }
+
+.treatment-bridge {
+  display: block;
+  width: calc(501 * var(--t));
+  height: auto;
+  margin: calc(16 * var(--t)) 0 0 calc(-49 * var(--t));
+}
+
+.treatment-benefits {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: calc(13 * var(--t)) calc(10 * var(--t));
+  margin: calc(13 * var(--t)) 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.treatment-benefit {
+  display: grid;
+  grid-template-columns: calc(52 * var(--t)) minmax(0, 1fr);
+  gap: calc(13 * var(--t));
+  min-height: calc(180 * var(--t));
+  padding: calc(17 * var(--t)) calc(8 * var(--t)) calc(18 * var(--t)) calc(23 * var(--t));
+  border-radius: calc(21 * var(--t));
+  background: #f3f3f5;
+}
+
+.treatment-benefit:nth-child(even) { column-gap: calc(17 * var(--t)); }
+.treatment-benefit:nth-child(5) { column-gap: calc(7 * var(--t)); }
+
+.treatment-benefit img {
+  display: block;
+  width: 100%;
+  height: calc(60 * var(--t));
+  object-fit: contain;
+  object-position: center top;
+}
+
+.treatment-benefit > div { padding-top: calc(9 * var(--t)); }
+
+.treatment-benefit h3, .treatment-step h3 {
+  margin: 0;
+  font-size: calc(21 * var(--t));
+  font-weight: 760;
+  line-height: 1.03;
+  letter-spacing: -0.052em;
+}
+
+.treatment-benefit p, .treatment-step p {
+  margin: calc(8 * var(--t)) 0 0;
+  font-size: calc(14.25 * var(--t));
+  line-height: 1.21;
+  letter-spacing: -0.032em;
+}
+
+.treatment-process {
+  display: grid;
+  grid-template-columns: minmax(0, 438fr) minmax(0, 555fr);
+  grid-template-areas: "heading steps" "crown steps" "button steps";
+  align-items: start;
+  column-gap: calc(34 * var(--t));
+  margin: calc(43 * var(--t)) calc(27 * var(--t)) 0 calc(32 * var(--t));
+}
+
+.treatment-process .treatment-heading {
+  grid-area: heading;
+  margin: calc(-4 * var(--t)) 0 calc(36 * var(--t)) calc(16 * var(--t));
+}
+
+.treatment-crown {
+  grid-area: crown;
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: calc(43 * var(--t));
+}
+
+.treatment-steps {
+  --step-gutter: calc(41 * var(--t));
+  --marker-size: calc(14 * var(--t));
+  grid-area: steps;
+  margin: 0;
+  padding: 0 0 0 var(--step-gutter);
+  list-style: none;
+}
+
+.treatment-step {
+  --marker-offset: calc(22 * var(--t));
+  position: relative;
+  display: grid;
+  grid-template-columns: calc(43 * var(--t)) minmax(0, 1fr) calc(157 * var(--t));
+  align-items: start;
+  gap: calc(12 * var(--t));
+  padding: calc(9 * var(--t)) 0;
+  border-block-end: 1px solid #dedee0;
+}
+
+.treatment-step:first-child { --marker-offset: calc(16 * var(--t)); padding-top: 0; }
+.treatment-step:last-child { border-block-end: 0; }
+
+.treatment-step::before, .treatment-step::after {
+  content: "";
+  position: absolute;
+  pointer-events: none;
+}
+
+.treatment-step::before {
+  z-index: 1;
+  inset-inline-start: calc(-1 * var(--step-gutter));
+  top: var(--marker-offset);
+  width: var(--marker-size);
+  height: var(--marker-size);
+  border: max(1px, calc(1.6 * var(--t))) solid #828287;
+  border-radius: 50%;
+  background: #fdfdfd;
+}
+
+.treatment-step::after {
+  inset-inline-start: calc(-1 * var(--step-gutter) + (var(--marker-size) - 1px) / 2);
+  top: 0;
+  bottom: -1px;
+  width: 1px;
+  background: #929296;
+}
+
+.treatment-step:first-child::after { top: calc(var(--marker-offset) + var(--marker-size) / 2); }
+.treatment-step:last-child::after { bottom: auto; height: calc(var(--marker-offset) + var(--marker-size) / 2); }
+
+.treatment-step-number {
+  margin-top: calc(3 * var(--t));
+  color: #77777c;
+  font-family: "Instrument Serif", Georgia, serif;
+  font-size: calc(30 * var(--t));
+  font-style: italic;
+  line-height: 1;
+  letter-spacing: -0.025em;
+  width: fit-content;
+  transform: scaleX(1.2);
+  transform-origin: left center;
+  -webkit-text-stroke: calc(0.35 * var(--t));
+}
+
+.treatment-step > div { padding-top: calc(4 * var(--t)); }
+.treatment-step p { margin-top: calc(5 * var(--t)); }
+
+.treatment-step img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: calc(19 * var(--t));
+}
+
+.implant-treatment .treatment-cta { justify-content: space-between; }
+
+.treatment-cta {
+  grid-area: button;
+  gap: calc(16 * var(--t));
+  width: calc(441 * var(--t));
+  min-height: calc(67 * var(--t));
+  margin: calc(39 * var(--t)) 0 0 calc(1 * var(--t));
+  padding: calc(10 * var(--t)) calc(27 * var(--t)) calc(10 * var(--t)) calc(41 * var(--t));
+  font-size: calc(27 * var(--t));
+  letter-spacing: -0.036em;
+  white-space: nowrap;
+}
+
+.treatment-cta img { flex: none; width: calc(35 * var(--t)); height: auto; }
+
+@media (min-width: 940px) {
+  .treatment-heading, .treatment-benefit:nth-child(5) h3 { white-space: nowrap; }
+  .treatment-benefit:nth-child(5) h3 { font-size: calc(20 * var(--t)); }
+  .treatment-process .treatment-heading em { display: inline-block; transform: scaleX(1.24); transform-origin: left center; }
+  .treatment-step:nth-child(3) p { margin-inline-end: calc(-7 * var(--t)); letter-spacing: -0.038em; }
+}
+
+@media (max-width: 939px) {
+  .implant-treatment { --t: 1px; padding: clamp(36px, 6vw, 56px) var(--gutter); }
+  .treatment-overview { display: block; margin-inline: 0; }
+  .treatment-heading { font-size: clamp(35px, 6.5vw, 55px); }
+  .treatment-intro .treatment-heading { margin-bottom: 18px; }
+  .implant-treatment br { display: none; }
+  .treatment-intro .treatment-heading em { transform: none; }
+  .treatment-intro p { width: min(100%, 590px); font-size: clamp(16px, 2.4vw, 19px); line-height: 1.45; }
+  .treatment-bridge { width: min(100%, 501px); margin: 16px auto 0; }
+  .treatment-benefits { margin-top: 16px; }
+  .treatment-benefit:nth-child(n) { grid-template-columns: 39px minmax(0, 1fr); min-height: 0; padding: 17px 14px; gap: 12px; border-radius: 17px; }
+  .treatment-benefit img { height: 45px; }
+  .treatment-benefit > div { padding-top: 0; }
+  .treatment-benefit h3, .treatment-step h3 { font-size: clamp(18px, 2.9vw, 22px); line-height: 1.08; }
+  .treatment-benefit p, .treatment-step p { font-size: clamp(15px, 2.3vw, 17px); line-height: 1.4; }
+  .treatment-process { grid-template-columns: minmax(0, 1fr); grid-template-areas: "heading" "crown" "steps" "button"; gap: 21px; margin: 37px 0 0; }
+  .treatment-process .treatment-heading { margin: 0; }
+  .treatment-crown { width: min(100%, 439px); justify-self: center; border-radius: 24px; }
+  .treatment-steps { --step-gutter: 19px; --marker-size: 10px; }
+  .treatment-step { grid-template-columns: 23px minmax(0, 1fr) clamp(65px, 19vw, 125px); gap: 8px; padding-block: 12px; }
+  .treatment-step-number { font-size: 22px; }
+  .treatment-step img { border-radius: 10px; }
+  .treatment-cta { width: fit-content; max-width: 100%; min-height: 54px; margin: 0; padding: 8px 16px; gap: 10px; font-size: clamp(17px, 3.2vw, 24px); }
+  .treatment-cta img { width: 29px; }
+}
+
+@media (max-width: 550px) {
+  .treatment-benefits { grid-template-columns: minmax(0, 1fr); }
+  .treatment-step { grid-template-areas: "number title photo" ". copy copy"; }
+  .treatment-step > div { display: contents; }
+  .treatment-step-number { grid-area: number; }
+  .treatment-step h3 { grid-area: title; align-self: center; }
+  .treatment-step p { grid-area: copy; margin-top: 0; }
+  .treatment-step img { grid-area: photo; }
+}

@@ -1,0 +1,122 @@
+.implant-problems {
+  --problem-unit: 0.0598086124cqw;
+  padding: calc(45 * var(--problem-unit)) calc(66 * var(--problem-unit)) calc(31 * var(--problem-unit));
+  background: #faf9fa;
+}
+
+.implant-problems-intro { margin-inline: calc(13 * var(--problem-unit)); }
+.implant-problems-intro p, .implant-problem p { margin: 0; }
+
+.implant-problems-eyebrow {
+  font-size: calc(23 * var(--problem-unit));
+  font-weight: 525;
+  line-height: 1.25;
+  letter-spacing: -0.035em;
+}
+
+.implant-problems-eyebrow span { font-size: 0.65em; vertical-align: 0.16em; }
+
+.implant-problems-intro h2 {
+  margin: calc(16 * var(--problem-unit)) 0 calc(14 * var(--problem-unit));
+  font-size: calc(59.5 * var(--problem-unit));
+  line-height: 1.06;
+  letter-spacing: -0.036em;
+  font-weight: 760;
+}
+
+.implant-problems-summary {
+  font-size: calc(23.5 * var(--problem-unit));
+  line-height: 1.27;
+  letter-spacing: -0.022em;
+}
+
+.implant-problems-list {
+  display: grid;
+  grid-template-columns: minmax(0, 448fr) minmax(0, 95fr) minmax(0, 367fr) minmax(0, 83fr) minmax(0, 474fr);
+  grid-template-rows: minmax(calc(286 * var(--problem-unit)), auto) minmax(calc(266 * var(--problem-unit)), auto);
+  gap: calc(18 * var(--problem-unit));
+  margin: calc(39 * var(--problem-unit)) 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.implant-problem {
+  min-width: 0;
+  padding: calc(19 * var(--problem-unit)) calc(29 * var(--problem-unit)) calc(24 * var(--problem-unit)) calc(35 * var(--problem-unit));
+  border-radius: calc(29 * var(--problem-unit));
+  background: #f4f3f5;
+}
+
+.implant-problem:nth-child(2) { background: #050505; color: #fafafa; }
+
+@media (min-width: 1100px) {
+  .implant-problem:nth-child(1) { grid-column: 1 / 3; }
+  .implant-problem:nth-child(2) { grid-column: 3 / 5; }
+  .implant-problem:nth-child(5) { grid-column: 2 / 4; }
+  .implant-problem:nth-child(6) { grid-column: 4 / 6; }
+}
+
+.implant-problem-number {
+  display: block;
+  font-family: "Instrument Serif", Georgia, serif;
+  font-size: calc(39 * var(--problem-unit));
+  font-weight: 400;
+  font-style: italic;
+  line-height: 1.03;
+  letter-spacing: -0.03em;
+}
+
+.implant-problem h3 {
+  margin: calc(20 * var(--problem-unit)) 0 calc(16 * var(--problem-unit));
+  font-size: calc(41 * var(--problem-unit));
+  font-weight: 760;
+  line-height: 1;
+  letter-spacing: -0.043em;
+}
+
+.implant-problem p {
+  font-size: calc(22 * var(--problem-unit));
+  line-height: 1.22;
+  letter-spacing: -0.017em;
+}
+
+@media (min-width: 1100px) {
+  .implant-problem:nth-child(n + 4) { padding-bottom: calc(15 * var(--problem-unit)); }
+  .implant-problem:nth-child(n + 4) h3 { margin-top: calc(13 * var(--problem-unit)); }
+  .implant-problem:nth-child(6) h3 { margin-top: calc(17 * var(--problem-unit)); }
+}
+
+.implant-problems .implant-problems-cta { justify-content: space-between; }
+
+.implant-problems-cta {
+  gap: calc(20 * var(--problem-unit));
+  width: calc(409 * var(--problem-unit));
+  min-height: calc(70 * var(--problem-unit));
+  margin: calc(35 * var(--problem-unit)) 0 0 calc(7 * var(--problem-unit));
+  padding: calc(10 * var(--problem-unit)) calc(30 * var(--problem-unit)) calc(10 * var(--problem-unit)) calc(42 * var(--problem-unit));
+  font-size: calc(30 * var(--problem-unit));
+  letter-spacing: -0.04em;
+  white-space: nowrap;
+}
+
+.implant-problems-cta img { flex: none; width: calc(42 * var(--problem-unit)); height: auto; }
+
+@media (max-width: 1099px) {
+  .implant-problems { padding: clamp(36px, 6vw, 56px) var(--gutter); }
+  .implant-problems-intro { margin-inline: 0; }
+  .implant-problems-eyebrow { font-size: clamp(16px, 2.4vw, 21px); }
+  .implant-problems-intro h2 { margin: 12px 0; font-size: clamp(30px, 5.2vw, 52px); text-wrap: balance; }
+  .implant-problems-summary { font-size: clamp(16px, 2.4vw, 20px); }
+  .implant-problems-list { grid-template-columns: repeat(2, minmax(0, 1fr)); grid-template-rows: none; gap: 12px; margin-top: 24px; }
+  .implant-problem { padding: clamp(19px, 3.2vw, 30px); border-radius: 20px; }
+  .implant-problem-number { font-size: clamp(25px, 4vw, 32px); }
+  .implant-problem h3 { margin: 12px 0 9px; font-size: clamp(24px, 4vw, 34px); }
+  .implant-problem p { font-size: clamp(16px, 2.4vw, 19px); }
+  .implant-problem br { display: none; }
+  .implant-problems-cta { width: auto; max-width: 100%; min-height: 54px; margin: 24px 0 0; padding: 7px 17px 7px 21px; gap: 14px; font-size: clamp(19px, 3.6vw, 26px); }
+  .implant-problems-cta img { width: 32px; }
+}
+
+@media (max-width: 570px) {
+  .implant-problems-list { grid-template-columns: minmax(0, 1fr); }
+}

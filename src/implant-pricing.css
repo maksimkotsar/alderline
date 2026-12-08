@@ -1,0 +1,242 @@
+.implant-pricing {
+  --q: 0.0920810313cqw;
+  padding: calc(20 * var(--q)) 0 calc(14 * var(--q));
+  background: #fdfdfd;
+}
+
+.pricing-intro { margin-inline: calc(48 * var(--q)) calc(37 * var(--q)); }
+
+.pricing-heading {
+  margin: 0;
+  font-size: calc(51 * var(--q));
+  font-weight: 780;
+  line-height: 1.02;
+  letter-spacing: -0.044em;
+}
+
+.pricing-intro .pricing-heading { font-size: calc(52.5 * var(--q)); letter-spacing: -0.032em; }
+
+.pricing-intro p, .quote-coverage > p {
+  margin: calc(11 * var(--q)) 0 0;
+  font-size: calc(21 * var(--q));
+  line-height: 1.24;
+  letter-spacing: -0.033em;
+}
+
+.quote-packages {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: calc(15 * var(--q));
+  margin: calc(26 * var(--q)) calc(35 * var(--q)) 0 calc(37 * var(--q));
+}
+
+.quote-package {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  padding: calc(26 * var(--q)) calc(24 * var(--q)) calc(27 * var(--q)) calc(31 * var(--q));
+  border-radius: calc(24 * var(--q));
+  background: radial-gradient(ellipse at 54% 46%, #fdfdfd 20%, #fafafb 59%, #f2f2f4);
+}
+
+.quote-package-head {
+  position: relative;
+  min-height: calc(136 * var(--q));
+  border-block-end: 1px solid #d5d5d8;
+}
+
+.quote-package h3 {
+  position: relative;
+  z-index: 1;
+  margin: 0;
+  font-size: calc(27 * var(--q));
+  font-weight: 775;
+  line-height: 1.08;
+  letter-spacing: -0.048em;
+}
+
+.quote-price {
+  position: relative;
+  z-index: 1;
+  margin: calc(15 * var(--q)) 0 0;
+  font-size: calc(37 * var(--q));
+  font-weight: 800;
+  line-height: 1.04;
+  letter-spacing: -0.06em;
+}
+
+.quote-package-scope {
+  position: relative;
+  z-index: 1;
+  margin: calc(5 * var(--q)) 0 0;
+  color: #414144;
+  font-size: calc(20 * var(--q));
+  line-height: 1.2;
+  letter-spacing: -0.031em;
+}
+
+.quote-package-picture {
+  position: absolute;
+  inset: calc(28 * var(--q)) calc(-9 * var(--q)) auto auto;
+  width: calc(138 * var(--q));
+  height: auto;
+}
+
+.quote-package:nth-child(2) .quote-package-picture { inset-block-start: calc(11 * var(--q)); width: calc(140 * var(--q)); }
+
+.quote-package-items, .quote-coverage-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.quote-package-items {
+  display: grid;
+  gap: calc(5 * var(--q));
+  margin: calc(11 * var(--q)) 0 calc(24 * var(--q));
+}
+
+.quote-package-items li, .quote-coverage-list li {
+  display: flex;
+  align-items: center;
+  min-width: 0;
+  font-size: calc(19.5 * var(--q));
+  line-height: 1.15;
+  letter-spacing: -0.025em;
+}
+
+.quote-package-items li { gap: calc(18 * var(--q)); }
+
+.quote-package-items img { flex: none; width: calc(28 * var(--q)); height: auto; }
+
+.quote-estimate-cta, .quote-financing-cta {
+  gap: calc(13 * var(--q));
+  min-height: calc(52 * var(--q));
+  padding: calc(8 * var(--q)) calc(13 * var(--q));
+  font-size: calc(24 * var(--q));
+  letter-spacing: -0.037em;
+}
+
+.quote-estimate-cta {
+  width: calc(100% - 7 * var(--q));
+  margin: auto 0 0 calc(-2 * var(--q));
+}
+
+.quote-estimate-cta img, .quote-financing-cta img { flex: none; width: calc(32 * var(--q)); height: auto; }
+
+.quote-benchmark {
+  margin: calc(11 * var(--q)) calc(35 * var(--q)) 0 calc(50 * var(--q));
+  color: #3d3f43;
+  font-size: calc(14.5 * var(--q));
+  font-style: italic;
+  line-height: 1.25;
+  letter-spacing: -0.03em;
+}
+
+.quote-benchmark a { text-decoration: underline; text-decoration-color: #9d9fa3; text-underline-offset: 0.16em; }
+.quote-benchmark a:hover { text-decoration-color: currentColor; }
+
+.quote-coverage { margin: calc(57 * var(--q)) calc(34 * var(--q)) 0 calc(44 * var(--q)); }
+.quote-coverage > p { margin-inline-start: calc(5 * var(--q)); }
+
+.quote-coverage-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 325fr) minmax(0, 347fr) minmax(0, 330fr);
+  margin: calc(25 * var(--q)) 0 0 calc(5 * var(--q));
+}
+
+.quote-coverage-list {
+  display: grid;
+  grid-template-rows: repeat(3, minmax(calc(52.5 * var(--q)), auto));
+}
+
+.quote-coverage-list + .quote-coverage-list {
+  padding-inline-start: calc(35 * var(--q));
+  border-inline-start: 1px solid #c9c9cc;
+}
+
+.quote-coverage-list li { gap: calc(20 * var(--q)); padding-inline-end: calc(7 * var(--q)); }
+.quote-coverage-list img { flex: none; width: calc(38 * var(--q)); height: auto; }
+
+.quote-financing {
+  position: relative;
+  overflow: hidden;
+  min-height: calc(361 * var(--q));
+  margin: calc(52 * var(--q)) calc(19 * var(--q)) 0;
+  padding: calc(25 * var(--q)) calc(34 * var(--q));
+  border-radius: calc(27 * var(--q));
+  background: radial-gradient(ellipse at 37% 58%, #fbfbfc 14%, #f1f1f3 100%);
+}
+
+.quote-financing-copy { position: relative; z-index: 1; width: calc(535 * var(--q)); }
+.quote-financing .pricing-heading { line-height: 0.96; }
+
+.quote-financing-copy p {
+  margin: calc(15 * var(--q)) 0 0;
+  font-size: calc(18 * var(--q));
+  line-height: 1.3;
+  letter-spacing: -0.029em;
+}
+
+.quote-financing-copy p + p { margin-top: calc(12 * var(--q)); }
+
+.quote-financing-cta {
+  width: calc(393 * var(--q));
+  min-height: calc(49 * var(--q));
+  margin-top: calc(21 * var(--q));
+  font-size: calc(23 * var(--q));
+}
+
+.quote-financing-image {
+  position: absolute;
+  inset: auto calc(3 * var(--q)) calc(4 * var(--q)) auto;
+  width: calc(474 * var(--q));
+  height: auto;
+}
+
+@media (min-width: 940px) {
+  .pricing-intro h2, .quote-price { white-space: nowrap; }
+}
+
+@media (max-width: 939px) {
+  .implant-pricing { --q: 1px; padding: clamp(36px, 6vw, 56px) var(--gutter) 18px; }
+  .pricing-intro, .quote-coverage, .quote-financing { margin-inline: 0; }
+  .pricing-heading, .pricing-intro .pricing-heading { font-size: clamp(33px, 6vw, 50px); line-height: 1.04; }
+  .pricing-intro p, .quote-coverage > p { font-size: clamp(16px, 2.7vw, 20px); line-height: 1.4; }
+  .pricing-intro br, .quote-coverage-list br, .quote-financing-copy p br { display: none; }
+  .quote-packages { gap: 12px; margin: 22px 0 0; }
+  .quote-package { container-type: inline-size; padding: clamp(15px, 3vw, 24px); border-radius: 20px; }
+  .quote-package-head { display: grid; grid-template-columns: minmax(0, 1fr) 80px; align-items: center; min-height: 0; padding-bottom: 5px; }
+  .quote-package h3 { grid-column: 1 / -1; font-size: clamp(22px, 3.8vw, 28px); }
+  .quote-price { grid-column: 1 / -1; margin-top: 9px; font-size: clamp(24px, 10.6cqw, 35px); white-space: nowrap; }
+  .quote-package-scope { margin: 0; font-size: clamp(16px, 2.7vw, 18px); }
+  .quote-package:nth-child(n) .quote-package-picture { position: static; justify-self: end; width: 80px; height: 60px; margin-top: 3px; object-fit: contain; object-position: right center; }
+  .quote-package-items { gap: 7px; margin: 12px 0 16px; }
+  .quote-package-items li, .quote-coverage-list li { font-size: clamp(16px, 2.4vw, 18px); }
+  .quote-package-items li { gap: 10px; }
+  .quote-package-items img { width: 23px; }
+  .quote-estimate-cta, .quote-financing-cta { min-height: 48px; gap: 8px; padding: 7px 10px; font-size: clamp(16px, 3vw, 20px); }
+  .quote-estimate-cta { width: 100%; margin-inline-start: 0; }
+  .quote-estimate-cta img, .quote-financing-cta img { width: 27px; }
+  .quote-benchmark { margin: 10px 0 0; font-size: 13px; line-height: 1.4; }
+  .quote-coverage { margin-top: 36px; }
+  .quote-coverage > p, .quote-coverage-grid { margin-inline-start: 0; }
+  .quote-coverage-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); margin-top: 17px; }
+  .quote-coverage-list { grid-template-rows: repeat(3, minmax(46px, auto)); }
+  .quote-coverage-list + .quote-coverage-list { padding-inline-start: 10px; }
+  .quote-coverage-list li { gap: 8px; }
+  .quote-coverage-list img { width: 27px; }
+  .quote-financing { min-height: 0; margin-top: 30px; padding: clamp(17px, 3vw, 28px); border-radius: 20px; }
+  .quote-financing-copy { width: auto; }
+  .quote-financing .pricing-heading { line-height: 1.02; }
+  .quote-financing-copy p { font-size: clamp(16px, 2.6vw, 18px); line-height: 1.43; }
+  .quote-financing-cta { width: auto; max-width: 100%; margin-top: 16px; }
+  .quote-financing-image { position: static; display: block; width: min(100%, 410px); margin: 9px auto 0; }
+}
+
+@media (max-width: 650px) {
+  .quote-packages, .quote-coverage-grid { grid-template-columns: minmax(0, 1fr); }
+  .quote-coverage-list + .quote-coverage-list { padding-inline-start: 0; border-inline-start: 0; }
+  .quote-coverage-list { grid-template-rows: repeat(3, minmax(40px, auto)); }
+  .quote-financing .pricing-heading br { display: none; }
+}
