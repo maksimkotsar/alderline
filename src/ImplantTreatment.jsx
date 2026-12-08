@@ -85,7 +85,7 @@ export function ImplantTreatment({ onConsultation }) {
       <div className="treatment-overview">
         <div className="treatment-intro">
           <h2 className="treatment-heading" id="implant-treatment-title">
-            A Complete Smile <br />Supported by <em>4–6 Implants</em>
+            A Complete Smile <br />Supported&nbsp;by <em>4–6 Implants</em>
           </h2>
           <p>Full-arch dental implants replace an entire upper or lower set of teeth using strategically positioned implants that support a fixed, custom-designed bridge.</p>
           <p>Unlike traditional dentures, your new teeth are attached to the implants rather than resting loosely on your gums.</p>
