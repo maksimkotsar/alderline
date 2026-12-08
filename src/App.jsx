@@ -115,33 +115,23 @@ function ImplantHero({ onConsultation }) {
 }
 
 function ConsultationDialog({ dialogRef }) {
-  const [review, setReview] = useState(false);
   const titleId = useId();
   const formRef = useRef(null);
-
-  function reviewRequest(event) {
-    event.preventDefault();
-    setReview(true);
-  }
 
   return (
     <dialog
       className="consultation-dialog"
       aria-labelledby={titleId}
       ref={dialogRef}
-      onClose={() => {
-        formRef.current.reset();
-        setReview(false);
-      }}
+      onClose={() => formRef.current.reset()}
     >
       <button type="button" className="dialog-close" onClick={() => dialogRef.current.close()}>Close</button>
       <h2 id={titleId}>Schedule a consultation</h2>
       <p>Online booking is currently unavailable.</p>
-      <form className="consultation-form" ref={formRef} onSubmit={reviewRequest}>
+      <form className="consultation-form" ref={formRef} onSubmit={(event) => event.preventDefault()}>
         <label>Full name<input name="name" autoComplete="name" required /></label>
         <label>Email address<input name="email" type="email" autoComplete="email" required /></label>
         <button className="pill" type="submit">Review request</button>
-        {review && <p role="status">Your details are ready. Online booking must be connected to submit a request.</p>}
       </form>
     </dialog>
   );

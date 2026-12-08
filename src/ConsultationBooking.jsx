@@ -1,4 +1,3 @@
-import { useState } from "react";
 import { assetUrl } from "./assetUrl.js";
 import "./consultation-booking.css";
 
@@ -25,13 +24,6 @@ const situations = [
 ];
 
 export function ConsultationBooking() {
-  const [reviewed, setReviewed] = useState(false);
-
-  function reviewRequest(event) {
-    event.preventDefault();
-    setReviewed(true);
-  }
-
   return (
     <section className="consultation-booking" id="book-consultation" aria-labelledby="booking-title">
       <img className="booking-portrait" src={assetUrl("booking-portrait.webp")} alt="" width="472" height="835" loading="lazy" />
@@ -57,7 +49,7 @@ export function ConsultationBooking() {
         </ul>
       </div>
 
-      <form className="booking-form" aria-labelledby="booking-form-title" onSubmit={reviewRequest} onChange={() => setReviewed(false)}>
+      <form className="booking-form" aria-labelledby="booking-form-title" onSubmit={(event) => event.preventDefault()}>
         <h3 id="booking-form-title">Schedule Your Dental <br />Implant Consultation</h3>
         <div className="booking-fields">
           {contactFields.map(({ name, label, type, autoComplete, icon, wide }) => (
@@ -84,7 +76,6 @@ export function ConsultationBooking() {
           <img src={assetUrl("arrow-right.png")} alt="" width="38" height="33" />
         </button>
         <p className="booking-note">Understand your options first. Decide about treatment second.</p>
-        <p className="booking-status" role="status">{reviewed && "Your details are ready. Online booking must be connected to submit a request."}</p>
       </form>
     </section>
   );
