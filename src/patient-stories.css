@@ -153,18 +153,6 @@
   letter-spacing: -0.025em;
 }
 
-.case-source {
-  margin: calc(8 * var(--c)) 0 0 calc(9 * var(--c));
-  color: #43464a;
-  font-size: calc(15.5 * var(--c));
-  font-style: italic;
-  line-height: 1.25;
-  letter-spacing: -0.025em;
-}
-
-.case-source a { text-decoration: underline; text-decoration-color: #a4a8ad; text-underline-offset: 0.16em; }
-.case-source a:hover { text-decoration-color: currentColor; }
-
 .patient-stories-footer {
   display: grid;
   justify-items: center;
@@ -228,7 +216,6 @@
   .case-stat dt img { height: 33px; width: 50px; }
   .case-stat dd { font-size: clamp(14px, 2vw, 16px); }
   .case-result { margin-inline-start: 0; padding: 8px 11px; border-radius: 14px; font-size: clamp(16px, 2.6vw, 19px); }
-  .case-source { margin-inline-start: 0; font-size: 14px; }
   .patient-stories-footer { padding: 22px 0 16px; }
   .patient-stories-cta { width: auto; max-width: 100%; min-height: 53px; padding: 9px 14px 9px 16px; gap: 9px; font-size: clamp(16px, 4vw, 23px); }
   .patient-stories-cta img { width: 28px; }

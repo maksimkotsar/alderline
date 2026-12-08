@@ -14,8 +14,6 @@ const cases = [
     timing: ["1 day", <>Fixed temporary <br />teeth</>],
     restoration: <>Final fixed <br />bridges</>,
     result: "Both arches restored with fixed zirconia bridges.",
-    clinic: "Portland Perio Implant Center",
-    source: "https://portlandperioimplantcenter.com/double-zirconia-all-on-4-dental-implants/",
   },
   {
     id: "tami",
@@ -29,8 +27,6 @@ const cases = [
     timing: ["1 day", <>Temporary <br />teeth</>],
     restoration: <>Final fixed <br />restoration</>,
     result: "A fixed lower arch with improved chewing function.",
-    clinic: "Portland Perio Implant Center",
-    source: "https://portlandperioimplantcenter.com/lower-all-on-4-zirconia-case-study-tami/",
   },
   {
     id: "dominika",
@@ -44,13 +40,11 @@ const cases = [
     timing: ["3 months", <>Approximate <br />healing period</>],
     restoration: <>Final fixed <br />bridges</>,
     result: "Both arches restored with fixed zirconia teeth.",
-    clinic: "Advani Implant Institute",
-    source: "https://advaniimplantinstitute.com/case-dominika-all-on-6-upper-lower",
   },
 ];
 
 function CaseStudy({ study }) {
-  const { id, patient, title, description, width, height, implants, arches, timing, restoration, result, clinic, source } = study;
+  const { id, patient, title, description, width, height, implants, arches, timing, restoration, result } = study;
   const stats = [
     ["implant", ...implants],
     arches,
@@ -78,9 +72,6 @@ function CaseStudy({ study }) {
         </dl>
 
         <p className="case-result"><strong>Result:</strong> {result}</p>
-        <p className="case-source">
-          Clinical case: <a href={source} aria-label={`Read ${patient}’s clinical case at ${clinic}`}>{clinic}</a>.
-        </p>
       </div>
     </article>
   );

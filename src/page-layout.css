@@ -138,7 +138,7 @@
   & .case-stat dt img { width: 42px; height: 29px; }
   & .case-stat dd { font-size: 0.875rem; line-height: 1.35; letter-spacing: -0.015em; }
   & .case-result { margin-inline-start: 0; padding: 7px 12px; font-size: var(--airy-card-copy); line-height: 1.4; border-radius: 12px; }
-  & .case-source, & .patient-stories-footer p { margin-inline-start: 0; font-size: 0.875rem; line-height: 1.4; }
+  & .patient-stories-footer p { margin-inline-start: 0; font-size: 0.875rem; line-height: 1.4; }
   & .patient-stories-footer { padding: 22px 0 0; background: none; }
 
   & .pricing-intro h2 { white-space: normal; }
@@ -254,15 +254,8 @@
     & .quote-financing { grid-template-columns: minmax(0, 1fr) minmax(90px, 28%); gap: 12px; }
 
     & .patient-case { grid-template-columns: 152px minmax(0, 1fr); }
-    & .case-content {
-      display: grid;
-      grid-template-columns: minmax(0, 1fr) max-content;
-      align-items: center;
-      gap: 8px 12px;
-    }
-
-    & :is(.case-content h3, .case-summary, .case-stats) { grid-column: 1 / -1; }
-    & :is(.case-summary, .case-stats, .case-result, .case-source) { margin-top: 0; }
+    & .case-content { display: grid; gap: 8px; }
+    & :is(.case-summary, .case-stats, .case-result) { margin-top: 0; }
     & .case-stat { padding-inline: 46px 8px; text-align: start; }
     & .case-stat dt { display: block; }
     & .case-stat dt img { position: absolute; inset: 50% auto auto 10px; width: 28px; transform: translateY(-50%); }
