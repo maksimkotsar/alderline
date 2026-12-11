@@ -4,6 +4,9 @@ import react from "@vitejs/plugin-react";
 export default defineConfig({
   build: {
     outDir: "dist/client",
+    rollupOptions: {
+      input: ["index.html", "ru/index.html"],
+    },
   },
   optimizeDeps: {
     include: ["react", "react-dom/client"],

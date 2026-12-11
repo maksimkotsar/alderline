@@ -2,6 +2,8 @@
 
 The clinic brand is Alderline.
 
+Serve the complete Russian clinic site at `/ru/` and the English version at `/`. Keep both languages on the shared components so pricing, forms, and section anchors stay in sync.
+
 The home page at `/` keeps the 1400px width and uses smaller typography with more line spacing. Keep the consultation plan, patient stories, and pricing sections closer in height to the surrounding sections. The former `/airy/` and `/compact/` addresses resolve to the home page and retain section anchors.
 On desktop, stretch the consultation topics panel to meet the bottom edge of the consultation photo.
 When treatment costs and financing appear side by side, extend the cost checklist to the bottom edge of the financing panel.
