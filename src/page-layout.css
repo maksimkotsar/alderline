@@ -278,17 +278,44 @@
 
   & :is(.hero-title, .booking-title) em { transform: none; }
 
+  & .pill { white-space: nowrap; }
+
+  & .header-cta {
+    width: auto;
+    padding-inline: 16px;
+  }
+
   & :is(.hero-cta, .implant-problems-cta, .treatment-cta, .booking-submit, .footer-book-cta) {
     padding-inline: clamp(14px, 2cqw, 28px);
     font-size: clamp(1rem, 1.65cqw, 1.375rem);
     line-height: 1.2;
-    white-space: normal;
+  }
+
+  & :is(.hero-cta, .implant-problems-cta, .treatment-cta, .footer-book-cta) {
+    width: fit-content;
+    max-width: 100%;
+  }
+
+  @media (min-width: 1100px) {
+    & .hero-cta { min-width: calc(457 * var(--u)); }
   }
 
   @media (max-width: 420px) {
+    & .pill {
+      gap: 8px;
+      padding-inline: 11px;
+      font-size: 0.875rem;
+    }
+
+    & .pill > img { width: 20px; }
+
     & .booking-topics li {
       flex-direction: column;
       align-items: flex-start;
     }
+  }
+
+  @media (max-width: 350px) {
+    & .faq-contact { padding-inline: 9px; }
   }
 }
