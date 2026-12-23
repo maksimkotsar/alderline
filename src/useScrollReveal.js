@@ -48,11 +48,27 @@ export function useScrollReveal(pageRef) {
       target.removeAttribute("data-reveal");
     }
 
+    function revealAtBottom() {
+      const remaining = document.documentElement.scrollHeight - (window.scrollY + window.innerHeight);
+      if (remaining > viewportInset) return;
+
+      for (const target of offscreen) {
+        if (target.dataset.reveal !== "pending") continue;
+        if (target.getBoundingClientRect().top < window.innerHeight) {
+          observer.unobserve(target);
+          target.dataset.reveal = "active";
+        }
+      }
+    }
+
     page.addEventListener("focusin", finishRevealOnFocus);
+    window.addEventListener("scroll", revealAtBottom, { passive: true });
+    revealAtBottom();
 
     return () => {
       observer.disconnect();
       page.removeEventListener("focusin", finishRevealOnFocus);
+      window.removeEventListener("scroll", revealAtBottom);
       offscreen.forEach((target) => target.removeAttribute("data-reveal"));
     };
   }, [pageRef]);

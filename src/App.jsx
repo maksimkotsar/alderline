@@ -1,4 +1,4 @@
-import { useId, useLayoutEffect, useRef, useState } from "react";
+import { useEffect, useId, useLayoutEffect, useRef, useState } from "react";
 import { assetUrl } from "./assetUrl.js";
 import { ImplantProblems } from "./ImplantProblems.jsx";
 import { DailyLife } from "./DailyLife.jsx";
@@ -30,7 +30,19 @@ const benefits = [
 function SiteHeader({ onConsultation }) {
   const [menuOpen, setMenuOpen] = useState(false);
   const navigationId = useId();
+  const headerRef = useRef(null);
   const menuButton = useRef(null);
+
+  useEffect(() => {
+    if (!menuOpen) return;
+    function handleOutside(event) {
+      if (headerRef.current && !headerRef.current.contains(event.target)) {
+        setMenuOpen(false);
+      }
+    }
+    document.addEventListener("pointerdown", handleOutside);
+    return () => document.removeEventListener("pointerdown", handleOutside);
+  }, [menuOpen]);
 
   function openFromNavigation() {
     if (menuOpen) menuButton.current.focus();
@@ -39,7 +51,7 @@ function SiteHeader({ onConsultation }) {
   }
 
   return (
-    <header className="site-header" onKeyDown={(event) => {
+    <header className="site-header" ref={headerRef} onKeyDown={(event) => {
       if (event.key === "Escape" && menuOpen) {
         setMenuOpen(false);
         menuButton.current.focus();
@@ -120,6 +132,9 @@ function ConsultationDialog({ dialogRef }) {
       className="consultation-dialog"
       aria-labelledby={titleId}
       ref={dialogRef}
+      onClick={(event) => {
+        if (event.target === dialogRef.current) dialogRef.current.close();
+      }}
       onClose={() => formRef.current.reset()}
     >
       <button type="button" className="dialog-close" onClick={() => dialogRef.current.close()}>{localize("Close", "Закрыть")}</button>

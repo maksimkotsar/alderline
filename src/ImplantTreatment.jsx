@@ -108,7 +108,7 @@ export function ImplantTreatment({ onConsultation }) {
 
       <section className="treatment-process" aria-labelledby="treatment-process-title">
         <h2 className="treatment-heading" id="treatment-process-title">
-          {localize(<>Your New Smile <br />in</>, "Новая улыбка за")} <em>{localize("6 Steps", "6 шагов")}</em>
+          {localize(<>Your New Smile <br />in</>, "Новая улыбка за")} <em>{localize("6\u00A0Steps", "6\u00A0шагов")}</em>
         </h2>
         <img className="treatment-crown" src={assetUrl("implant-crown.webp")} alt={localize("A porcelain crown on a dental implant", "Керамическая коронка на зубном импланте")} width="439" height="391" loading="lazy" />
 
